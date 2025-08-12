@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="header">
+        <div class="logo">ModaShop</div>
+        <div class="cart-icon" id="cartIcon">
+            <img src="https://cdn-icons-png.flaticon.com/512/263/263142.png" alt="Carrito">
+            <div class="cart-count" id="cartCount">0</div>
+        </div>
+    </div>
+    
+    <div class="products">
+        <div class="product">
+            <img src="https://static.nike.com/a/images/t_PDP_1280_v1/f_auto,q_auto:eco/skwgyqrbfzhu6uyeh0gg/air-max-270-zapatillas-GfknZb.png" alt="Zapatillas Nike" class="product-image">
+            <div class="product-info">
+                <h3 class="product-title">Nike</h3>
+                <p class="product-price">$120.00</p>
+                <button class="add-to-cart" data-id="1" data-name="Nike Air Max 270" data-price="120.00" data-image="https://static.nike.com/a/images/t_PDP_1280_v1/f_auto,q_auto:eco/skwgyqrbfzhu6uyeh0gg/air-max-270-zapatillas-GfknZb.png">Añadir al carrito</button>
+            </div>
+        </div>
+        
+        
+        <div class="product">
+            <img src="https://assets.adidas.com/images/h_840,f_auto,q_auto,fl_lossy,c_fill,g_auto/450c8a4a6a1f4e7b8d6aae2300a8e6a1_9366/Zapatillas_Adidas_Ultraboost_Light_Negro_HQ6071_01_standard.jpg" alt="Zapatillas Adidas" class="product-image">
+            <div class="product-info">
+                <h3 class="product-title">Adidas</h3>
+                <p class="product-price">$150.00</p>
+                <button class="add-to-cart" data-id="2" data-name="Adidas Ultraboost" data-price="150.00" data-image="https://assets.adidas.com/images/h_840,f_auto,q_auto,fl_lossy,c_fill,g_auto/450c8a4a6a1f4e7b8d6aae2300a8e6a1_9366/Zapatillas_Adidas_Ultraboost_Light_Negro_HQ6071_01_standard.jpg">Añadir al carrito</button>
+            </div>
+        </div>
+        
+        <div class="product">
+            <img src="https://puma.scene7.com/is/image/PUMA/376915_01?$PUMAGRID_DETAILS_LG$" alt="Zapatillas Puma" class="product-image">
+            <div class="product-info">
+                <h3 class="product-title">Puma RS-X</h3>
+                <p class="product-price">$90.00</p>
+                <button class="add-to-cart" data-id="3" data-name="Puma RS-X" data-price="90.00" data-image="https://puma.scene7.com/is/image/PUMA/376915_01?$PUMAGRID_DETAILS_LG$">Añadir al carrito</button>
+            </div>
+        </div>
+        
+        <div class="product">
+            <img src="https://images.vans.com/is/image/Vans/D5HY8C-HERO?$583x583$" alt="Zapatillas Vans" class="product-image">
+            <div class="product-info">
+                <h3 class="product-title">Vans</h3>
+                <p class="product-price">$70.00</p>
+                <button class="add-to-cart" data-id="4" data-name="Vans Old Skool" data-price="70.00" data-image="https://images.vans.com/is/image/Vans/D5HY8C-HERO?$583x583$">Añadir al carrito</button>
+            </div>
+        </div>
+    </div>
+    <div class="overlay" id="overlay"></div>
+    <div class="cart-modal" id="cartModal">
+        <div class="cart-header">
+            <h2>Tu Carrito</h2>
+            <button class="close-cart" id="closeCart">&times;</button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <p id="emptyCartMessage">Tu carrito está vacío</p>
+        </div>
+        <div class="cart-total">
+            Total: $<span id="cartTotal">0.00</span>
+        </div>
+        <button class="checkout-btn">Proceder al pago</button>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
